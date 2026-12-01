@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8" />
+    <title>Könyvjelzők</title>
+</head>
+<body>
+    <h1>Könyvjelzők</h1>
+
+    <div id="urlap">
+        <input type="text" id="szuro" placeholder="Szűrés cím szerint" />
+        <input type="text" id="cim" placeholder="Cím" />
+        <input type="text" id="url" placeholder="Webcím (https://...)" />
+        <input type="text" id="kategoria" placeholder="Kategória (nem kötelező)" />
+        <button id="hozzaad">Hozzáadás</button>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Cím</th>
+                <th>Webcím</th>
+                <th>Webhely</th>
+                <th>Kategória</th>
+                <th>Létrehozva</th>
+                <th>Átnevezés</th>
+                <th>Törlés</th>
+            </tr>
+        </thead>
+        <tbody id="tabla"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+</html>
